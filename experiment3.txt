@@ -1,0 +1,29 @@
+EXPERIMENT 3
+============================================================
+
+AIM:
+To master navigating and managing the Linux filesystem hierarchy using directory-oriented commands (cd, pwd, mkdir, rmdir) and their options, including logical vs. physical path resolution across symbolic links.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. pwd / pwd -L / pwd -P
+   -> Prints the current working directory; -L prints the logical path (including symlinks), while -P resolves symbolic links to show the actual physical path.
+
+2. mkdir -pm 755 app/build/logs/2026
+   -> Creates nested parent directories (-p) and sets directory permissions to 755 (-m) at creation time.
+
+3. mkdir -pv grandparent/parent/nested
+   -> Creates a nested directory hierarchy (-p) while printing verbose confirmation (-v) for each created directory.
+
+4. ls -ld app app/build/logs/2026
+   -> Displays long-format metadata (-l) for the directories themselves (-d) rather than their contents.
+
+5. ln -s /var/www/html link_dir
+   -> Creates a symbolic link named link_dir pointing to /var/www/html.
+
+6. cd link_dir / cd - / cd .. / cd ~ / cd /
+   -> Changes the current shell working directory (to symlink, previous directory via $OLDPWD, parent directory, home directory, or root directory).
+
+7. rmdir -pv grandparent/parent/nested
+   -> Safely removes empty nested directories recursively (-p) with verbose output (-v). Refuses to delete non-empty directories.
+
