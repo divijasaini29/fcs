@@ -1,0 +1,29 @@
+EXPERIMENT 13
+============================================================
+
+AIM:
+To analyze Linux computer system performance by monitoring real-time CPU utilization, memory usage, disk I/O activity, and running processes using top, htop, vmstat, iostat, and free.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. top
+   -> Displays a real-time dynamic view of running processes, PIDs, load averages, CPU utilization, and memory usage (press 'q' to exit).
+
+2. sudo apt update && sudo apt install htop
+   -> Updates package lists and installs the interactive htop process viewer.
+
+3. htop
+   -> Provides an interactive, color-coded view of per-core CPU bars, memory/swap usage, and processes (press F10 to quit).
+
+4. vmstat / vmstat 2
+   -> Displays process queue counts, virtual memory, swap activity, I/O, system interrupts, and CPU usage (every 2 seconds; Ctrl+C to stop).
+
+5. sudo apt install sysstat
+   -> Installs the sysstat package containing disk and CPU performance monitoring utilities.
+
+6. iostat / iostat 2
+   -> Displays CPU utilization averages and block device disk I/O throughput statistics (tps, kB_read/s, kB_wrtn/s).
+
+7. free -h
+   -> Displays physical RAM, buffers/cache, available memory, and swap usage in human-readable format.
+
