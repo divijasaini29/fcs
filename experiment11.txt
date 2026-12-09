@@ -1,0 +1,35 @@
+EXPERIMENT 11
+============================================================
+
+AIM:
+To create, configure, and connect via browser SSH to an Ubuntu Linux virtual machine on Google Cloud Compute Engine and execute essential Linux file, directory, memory, disk, and system inspection commands.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. pwd
+   -> Displays the current working directory (/home/divija) on the cloud VM.
+
+2. ls
+   -> Lists files and folders in the current directory.
+
+3. mkdir cloudlab && cd cloudlab
+   -> Creates the cloudlab directory and changes into it.
+
+4. echo "Cloud Computing Lab" > test.txt
+   -> Creates test.txt with sample text content.
+
+5. cat test.txt
+   -> Displays the contents of test.txt.
+
+6. whoami
+   -> Displays the username of the currently logged-in SSH user.
+
+7. free -h
+   -> Displays total, used, free, and available RAM and swap memory in human-readable format.
+
+8. df -h
+   -> Displays disk space usage and available storage across mounted filesystems in human-readable format.
+
+9. uname -a
+   -> Displays complete Linux operating system and GCP kernel version information.
+
