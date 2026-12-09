@@ -1,0 +1,38 @@
+EXPERIMENT 5
+============================================================
+
+AIM:
+To write, compile, and execute C programs demonstrating POSIX process creation and management in Linux using fork(), exec() (execlp()), and wait() system calls, and to study parent-child process relationships and lifecycle states.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. fork() [System Call]
+   -> Creates a new child process by duplicating the calling parent process's address space (returns 0 to child, child PID to parent).
+
+2. getpid() / getppid() [System Calls]
+   -> Retrieves the current Process ID (PID) and Parent Process ID (PPID).
+
+3. execlp("ls", "ls", "-l", NULL) [System Call]
+   -> Replaces the child process's memory image with a new executable binary (/bin/ls).
+
+4. wait(&status) / WIFEXITED() / WEXITSTATUS()
+   -> Blocks the parent process until a child terminates and extracts the child's exit status code.
+
+5. sleep(2) / exit(42)
+   -> Suspends process execution for 2 seconds and terminates the child process with exit status 42.
+
+6. gcc -Wall fork_demo.c -o fork_demo
+   -> Compiles fork_demo.c with all compiler warnings enabled (-Wall) into the executable fork_demo.
+
+7. gcc -Wall exec_demo.c -o exec_demo
+   -> Compiles exec_demo.c into the executable exec_demo.
+
+8. gcc -Wall wait_demo.c -o wait_demo
+   -> Compiles wait_demo.c into the executable wait_demo.
+
+9. ./fork_demo / ./exec_demo / ./wait_demo
+   -> Executes the compiled process-management demonstration programs.
+
+10. ps -ef | head -n 8
+   -> Displays a full-format snapshot of running processes showing PID, PPID, and parent-child hierarchy.
+
