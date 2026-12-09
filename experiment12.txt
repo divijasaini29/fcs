@@ -1,0 +1,35 @@
+EXPERIMENT 12
+============================================================
+
+AIM:
+To understand host-guest virtualization concepts by creating and configuring an Ubuntu-Lab virtual machine in Oracle VM VirtualBox and executing core Linux terminal commands inside the guest operating system.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. lsb_release -a
+   -> Displays Ubuntu distribution ID, release version, and codename inside the guest VM.
+
+2. pwd
+   -> Prints the current working directory inside the Ubuntu-Lab VM.
+
+3. ls
+   -> Lists files and directories in the guest OS home folder.
+
+4. mkdir lab
+   -> Creates a directory named lab inside the guest VM.
+
+5. cd lab
+   -> Enters the lab directory.
+
+6. echo "Virtualization Lab" > test.txt
+   -> Creates test.txt and writes text content to it.
+
+7. cat test.txt
+   -> Displays the contents of test.txt.
+
+8. uname -a
+   -> Displays the guest Linux kernel version and x86_64 architecture details.
+
+9. free -h
+   -> Displays allocated RAM and swap usage inside the virtual machine in human-readable units.
+
