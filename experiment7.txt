@@ -1,0 +1,47 @@
+EXPERIMENT 7
+============================================================
+
+AIM:
+To understand the core concepts of Distributed Version Control Systems (DVCS) using Git and perform fundamental Git operations including configuration, repository initialization, staging, committing, inspecting differences, and viewing commit history.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. sudo apt update && sudo apt install git -y
+   -> Updates package lists and installs Git on Ubuntu/Debian Linux.
+
+2. git --version
+   -> Verifies the installed Git version.
+
+3. git config --global user.name / user.email
+   -> Configures global author name and email metadata attached to Git commits.
+
+4. git config --global init.defaultBranch main
+   -> Sets 'main' as the default initial branch name for new repositories.
+
+5. git config --list
+   -> Displays all active Git configuration settings.
+
+6. mkdir ~/git_demo && cd ~/git_demo
+   -> Creates and navigates into the local project directory.
+
+7. git init
+   -> Initializes a new empty local Git repository by creating the hidden .git directory.
+
+8. echo "..." > README.md / app.js
+   -> Creates sample project files in the working directory.
+
+9. git status
+   -> Displays the state of the working directory and staging area (untracked, modified, or staged files).
+
+10. git add README.md / git add .
+   -> Stages specific files or all changes in the current directory into the Git staging area (index).
+
+11. git commit -m "..."
+   -> Records a permanent snapshot of staged changes in the local repository history with a descriptive message.
+
+12. git diff
+   -> Displays line-by-line differences between modified working directory files and the last committed snapshot.
+
+13. git log / git log --oneline / git log --stat
+   -> Displays the chronological commit history in full, condensed single-line, or file-statistics format.
+
