@@ -1,0 +1,83 @@
+EXPERIMENT 1
+============================================================
+
+AIM:
+To install, configure, and customize a Linux distribution (Ubuntu) on an Oracle VM VirtualBox virtual machine; understand the GNU Compiler Collection (GCC) toolchain and the four stages of C program compilation and execution; inspect and modify Linux file timestamps; and automate multi-file C project builds using a Makefile.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. sudo apt update
+   -> Refreshes the local package index from configured Ubuntu repositories.
+
+2. sudo apt install build-essential
+   -> Installs essential compilation tools including gcc, g++, libc6-dev, and the make utility.
+
+3. gcc --version
+   -> Displays the installed version and copyright details of the GCC compiler.
+
+4. make --version
+   -> Displays the installed version of the GNU Make build automation tool.
+
+5. touch <file>
+   -> Creates an empty source file (e.g., hello.c, main.c, calc.h) or updates timestamps.
+
+6. nano <file>
+   -> Opens the terminal text editor to write or edit C source code and the Makefile.
+
+7. cat <file>
+   -> Displays the contents of source files and the Makefile in the terminal.
+
+8. gcc -E hello.c -o hello.i
+   -> Runs only the Preprocessing stage, expanding headers and macros into hello.i.
+
+9. gcc -S hello.i -o hello.s
+   -> Runs the Compilation stage, translating preprocessed C code into assembly instructions (hello.s).
+
+10. gcc -c hello.s -o hello.o
+   -> Runs the Assembly stage, assembling assembly code into a relocatable machine object file (hello.o).
+
+11. gcc hello.o -o hello
+   -> Runs the Linking stage, linking object files with standard libraries to create an executable binary.
+
+12. gcc hello.c
+   -> Compiles and links hello.c directly into the default executable binary a.out.
+
+13. file hello.o hello
+   -> Inspects file types (confirming ELF relocatable object vs. ELF executable binary).
+
+14. ls -l
+   -> Lists files with permissions, ownership, sizes, and modification timestamps.
+
+15. head -n 8 hello.s
+   -> Displays the first 8 lines of the generated assembly file.
+
+16. ./a.out / ./hello / ./test.exe
+   -> Executes the compiled binary executable in the current directory.
+
+17. mkdir ~/ts_lab && cd ~/ts_lab
+   -> Creates the ts_lab directory and changes into it.
+
+18. echo "hello divija" > notes.txt
+   -> Writes text into notes.txt using output redirection.
+
+19. ls -lu notes.txt
+   -> Displays the last access time (atime) of notes.txt.
+
+20. ls -lc notes.txt
+   -> Displays the last status/metadata change time (ctime) of notes.txt.
+
+21. touch -a -t YYYYMMDDhhmm.ss notes.txt
+   -> Updates only the Access timestamp (atime) of notes.txt to a specific timestamp.
+
+22. touch -m -t YYYYMMDDhhmm.ss notes.txt
+   -> Updates only the Modification timestamp (mtime) of notes.txt to a specific timestamp.
+
+23. stat notes.txt
+   -> Displays complete inode metadata including Access, Modify, Change, and Birth timestamps.
+
+24. make
+   -> Reads the Makefile rules and automatically compiles modified C files and links test.exe.
+
+25. make clean
+   -> Executes the 'clean' target in the Makefile (rm -f *.o *.exe) to remove build artifacts.
+
