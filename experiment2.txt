@@ -1,0 +1,44 @@
+EXPERIMENT 2
+============================================================
+
+AIM:
+To build fundamental command-line interface (CLI) fluency in a Linux environment by navigating the filesystem hierarchy (ls, cd), performing file manipulation operations safely (cp, mv, rm), viewing text files (cat, less), and locating binaries and manual descriptions (whereis, whatis) along with their options.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. pwd
+   -> Prints the absolute path of the current working directory.
+
+2. mkdir -p ~/linux_lab/docs
+   -> Creates the parent directory linux_lab and subdirectory docs in a single command.
+
+3. cd ~/linux_lab / cd ~
+   -> Changes the current working directory to ~/linux_lab or the user's home directory (~).
+
+4. echo "..." > sample.txt / >> sample.txt
+   -> Creates sample.txt (>) or appends a line to it (>>).
+
+5. cp -v sample.txt docs/sample_backup.txt
+   -> Copies sample.txt to docs/sample_backup.txt in verbose mode (-v). Options also include -r (recursive), -i (interactive), and -u (update).
+
+6. mv -v sample.txt primary.txt
+   -> Renames or moves sample.txt to primary.txt in verbose mode (-v). Options also include -i, -f, and -n.
+
+7. cat -n primary.txt
+   -> Displays the full contents of primary.txt with line numbers (-n). Options also include -b, -E, and -s.
+
+8. less /etc/passwd
+   -> Opens /etc/passwd in an interactive paginated viewer (supports -N for line numbers, /pattern search, g/G navigation, and q to quit).
+
+9. ls -la
+   -> Lists all directory entries including hidden files (-a) in long listing format (-l). Other options: -h, -R, -t.
+
+10. whereis ls / whereis -b gcc
+   -> Locates binary executables (-b), source files (-s), and manual pages (-m) for a command.
+
+11. whatis cat / whatis less / whatis cp mv rm
+   -> Displays concise single-line manual page descriptions for specified commands.
+
+12. rm -r -i ~/linux_lab
+   -> Recursively (-r) removes the ~/linux_lab directory and its contents while prompting interactively (-i) before every removal.
+
