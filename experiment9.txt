@@ -1,0 +1,47 @@
+EXPERIMENT 9
+============================================================
+
+AIM:
+To create and configure a remote repository on GitHub and synchronize local and remote repositories by pushing commits, cloning repositories, and pulling remote updates.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. mkdir ~/github-sync-demo && cd ~/github-sync-demo
+   -> Creates and enters the local repository workspace.
+
+2. git init
+   -> Initializes a local Git repository.
+
+3. echo "..." > README.md / index.js
+   -> Creates initial project files.
+
+4. git add . && git commit -m "feat: Initial project setup"
+   -> Stages all files and creates the initial local commit.
+
+5. git branch -M main
+   -> Renames the current local branch to 'main'.
+
+6. git remote add origin <repo-url>
+   -> Links the local repository to the remote GitHub repository URL under the alias 'origin'.
+
+7. git remote -v
+   -> Verifies and displays configured remote fetch and push URLs.
+
+8. git push -u origin main
+   -> Uploads local 'main' branch commits to 'origin' and sets upstream tracking (-u).
+
+9. git clone <repo-url> cloned_project
+   -> Clones the remote GitHub repository into a new local directory named cloned_project.
+
+10. git log --oneline
+   -> Inspects the commit history in condensed single-line format.
+
+11. git push
+   -> Pushes new commits from the cloned workspace to the tracked remote branch.
+
+12. git pull origin main
+   -> Fetches remote changes from 'origin' and merges them into the local 'main' branch.
+
+13. cat README.md
+   -> Displays README.md to verify that pulled updates were synchronized locally.
+
