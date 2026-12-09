@@ -1,0 +1,59 @@
+EXPERIMENT 4
+============================================================
+
+AIM:
+To understand Linux user session auditing, privilege escalation, system telemetry monitoring, built-in documentation lookup, and terminal/power management using core administrative commands and their options.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. whoami
+   -> Displays the effective username of the current user session.
+
+2. id / id -un
+   -> Displays numeric and named User ID (UID), primary Group ID (GID), and supplementary group memberships (-u, -g, -G, -n).
+
+3. who -H
+   -> Displays currently logged-in users along with column headers (-H), terminal lines, and login timestamps (also supports -b, -a).
+
+4. tty
+   -> Prints the device file name of the terminal connected to standard input (e.g., /dev/pts/0).
+
+5. su
+   -> Switches the current shell session to another user account (options: - / -l for login shell, -c for single command).
+
+6. sudo -l
+   -> Lists the current user's allowed superuser/sudo privileges (other options: -u, -i, -v, -k).
+
+7. uname -a
+   -> Prints complete system and kernel information including kernel name (-s), release (-r), and hardware architecture (-m).
+
+8. uptime -p
+   -> Displays how long the system has been running in a human-readable pretty format (-p) (also supports -s).
+
+9. free -h
+   -> Displays total, used, free, shared, buff/cache, and available physical RAM and swap memory in human-readable units (-h).
+
+10. hostname / hostname -I
+   -> Displays the system's network hostname and all configured IP addresses (-I) (also supports -i, -f).
+
+11. date +"%Y-%m-%d %H:%M:%S"
+   -> Displays the current system date and time formatted with custom specifiers (also supports -u for UTC and -s to set time).
+
+12. cal 11 2026
+   -> Displays a terminal calendar for November 2026 (also supports -3, -y, and -j).
+
+13. man
+   -> Opens comprehensive reference manual pages for commands, system calls, and library functions (options: -k, -f).
+
+14. help -d cd
+   -> Displays a short built-in shell help description (-d) for Bash built-in commands like cd.
+
+15. history 4
+   -> Displays the last 4 executed commands from the shell history list (other options: -c, -d).
+
+16. clear
+   -> Clears the visible terminal screen display area (option: -x preserves scrollback).
+
+17. reboot
+   -> Restarts the operating system (options: -f for force, -p for poweroff).
+
