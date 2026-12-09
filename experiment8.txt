@@ -1,0 +1,53 @@
+EXPERIMENT 8
+============================================================
+
+AIM:
+To learn and execute essential Linux command-line operations for directory traversal, file and directory management, multi-mode file content inspection, and accessing built-in terminal documentation.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. pwd
+   -> Prints the absolute path of the current working directory.
+
+2. ls / ls -l / ls -la / ls -R
+   -> Lists directory contents in standard, long (-l), all-including-hidden (-la), and recursive (-R) formats.
+
+3. cd /tmp / cd ~ / cd ~/cli_lab
+   -> Navigates across directories using absolute paths and home directory shortcuts.
+
+4. mkdir -p ~/cli_lab/notes ~/cli_lab/data
+   -> Creates nested directory structures in one step.
+
+5. touch notes/day1.txt notes/day2.txt data/dataset1.csv
+   -> Creates multiple empty files simultaneously.
+
+6. echo "..." > notes/day1.txt
+   -> Writes text content into files using standard output redirection.
+
+7. cp notes/day1.txt notes/day1_backup.txt
+   -> Copies a file to create a backup copy.
+
+8. mv notes/day1_backup.txt data/ / mv notes/day2.txt notes/day2_archived.txt
+   -> Moves a file to another directory or renames a file in place.
+
+9. cat notes/day1.txt / cat -n notes/day1.txt notes/day2_archived.txt
+   -> Displays or concatenates file contents with line numbers (-n).
+
+10. less /etc/services
+   -> Opens a large file in an interactive paginated viewer.
+
+11. head -n 5 /etc/passwd / tail -n 5 /etc/passwd
+   -> Displays the first 5 lines (head) or last 5 lines (tail) of /etc/passwd.
+
+12. whatis cp ls
+   -> Displays single-line manual descriptions for cp and ls.
+
+13. cp --help
+   -> Displays quick command-line usage and option flags for cp.
+
+14. man mkdir / man -k "directory"
+   -> Opens the full manual page for mkdir or searches manual descriptions for a keyword (-k).
+
+15. rm -i / rmdir / rm -r -i
+   -> Interactively removes files (-i), empty directories (rmdir), and non-empty directory trees (-r -i).
+
