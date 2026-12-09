@@ -1,0 +1,29 @@
+EXPERIMENT 10
+============================================================
+
+AIM:
+To understand fundamental cloud computing concepts, compare cloud service models (IaaS, PaaS, SaaS) and deployment models (Public, Private, Hybrid, Community), and demonstrate them hands-on using Google Compute Engine, Google App Engine, and Google Docs.
+
+COMMANDS & SYSTEM CALLS USED:
+------------------------------------------------------------
+1. pwd
+   -> Displays the current working directory inside the Google Compute Engine Ubuntu VM (IaaS).
+
+2. ls
+   -> Lists files and directories in the cloud VM's home directory.
+
+3. mkdir cloudlab
+   -> Creates a new directory named cloudlab on the cloud VM.
+
+4. cd cloudlab
+   -> Navigates into the cloudlab directory.
+
+5. echo "Hello Cloud" > test.txt
+   -> Creates test.txt and writes text into it inside the cloud VM.
+
+6. cat test.txt
+   -> Displays the contents of test.txt.
+
+7. uname -a
+   -> Displays kernel and architecture details of the Google Cloud Compute Engine Ubuntu instance.
+
